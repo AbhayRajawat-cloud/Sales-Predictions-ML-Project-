@@ -1,5 +1,4 @@
-# Sales-Predictions-ML-Project
-# 📈 Sales Prediction using Machine Learning
+# Sales Prediction using Machine Learning
 
 Predicting product sales based on advertising expenditure using **Linear Regression**.
 
